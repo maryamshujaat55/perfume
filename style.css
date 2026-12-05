@@ -1,0 +1,239 @@
+*{
+    margin: 0%;
+    padding:0px;
+      box-sizing: border-box;
+}
+.main-website{
+    background: #090909;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar{
+  background-color:black;
+  color: white;
+ display: flex;
+ align-items: center;
+  border-bottom: 1px solid #302719;
+  padding: 20px 7%;
+}
+.logo{
+    width: 30%;
+ /* background-color: #302719; */
+}
+.logo h1{
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+.links{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    list-style: none;
+    width: 50%;
+    /* background-color: rgb(40, 117, 117); */
+}
+.links a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+.links li a:hover{
+color: #c9a45c;
+}
+.nav-btn{
+    width: 20%;
+    /* background-color: #302719; */
+   text-align: center;
+}
+.nav-btn button{
+   color: #c9a45c;
+   padding: 5px 10px;
+   border: 2px solid  #c9a45c;; 
+   background-color: black;
+}
+/* nav end */
+.hero{
+    background-color: #090909;
+    height: 600px;
+    display: flex;
+    align-items: center;
+   padding: 80px 10%;
+}
+/* .hero-content{
+} */
+.small-heading{
+    color: #c9a45c;
+    /* padding-bottom: 60px; */
+    font-size: 18px;
+    letter-spacing: 5px;
+}
+.hero-contents h1{
+    font-size: 80px;
+    line-height: 1.1;
+    margin: 20px 0px;
+      font-family: 'Cormorant Garamond', serif;
+}
+.hero-contents h1 span{
+    color: #c9a45c;
+}
+.description{
+    font-size: 17px;
+    color: grey;
+    margin-bottom: 30px;
+}
+.main-btn{
+    background-color:#c9a45c;
+    border: 2px solid #c9a45c;
+    font-weight: 14px;
+padding: 10px 10px;
+text-decoration: none;
+color: #000000;
+font-weight: 700;
+transition: all 0.3s ease;
+}
+.main-btn:hover{
+transform: translateY(-3px);
+}
+/* end */
+/* Section Heading */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #c9a45c;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    margin-top: 12px;
+}
+/* Collections */
+
+.collection {
+    padding: 90px 7%;
+    background: #111;
+}
+
+.collection-container {
+    display: grid;
+    flex-wrap: wrap;
+    gap: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.collection-card {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.75;
+    transition: 0.5s;
+}
+
+.collection-card:hover img {
+    transform: scale(1.08);
+}
+
+.collection-card h3 {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+}
+/* end */
+/* Products */
+
+.products {
+    padding: 90px 7%;
+}
+
+.product-container {
+   display: flex;
+   flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.product-card {
+    background: #151515;
+    border: 1px solid #302719;
+    text-align: center;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: #c9a45c;
+}
+
+.product-card img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    margin-top: 20px;
+}
+
+.product-card p {
+    color: #aaa;
+    font-size: 12px;
+    margin: 8px;
+}
+
+.product-card h4 {
+    color: #c9a45c;
+    margin: 15px;
+}
+
+.product-card button {
+    padding: 11px 25px;
+    background: #c9a45c;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+/* end */
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 45px 15px 20px;
+    border-top: 1px solid #302719;
+}
+.footer-logo{
+    display: flex;
+    justify-content: center;
+}
+footer p {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.copyright {
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+}
+/* end */
